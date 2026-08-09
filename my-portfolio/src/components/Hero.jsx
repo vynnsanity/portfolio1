@@ -1,11 +1,9 @@
 import { useState, useEffect, useRef } from "react";
-import { SiJavascript } from "react-icons/si";
-import { TbBrandCSharp } from "react-icons/tb";
 import profilePic from "../assets/profile.jpg";
 import profileReal from "../assets/profile-real.jpg";
-import { FaJava, FaPython, FaEnvelope, FaFacebook, FaInstagram, FaGithub } from "react-icons/fa";
+import {FaEnvelope, FaFacebook, FaInstagram, FaGithub } from "react-icons/fa";
 
-const roles = ["Full Stack Dev", "Game Dev", "Application/Software Dev", "Web Dev", "Machine Learning"];
+const roles = ["Full-Stack Dev", "Game Dev", "Mobile Dev", "Web Dev"];
 
 function Hero() {
   const [roleIndex, setRoleIndex] = useState(0);
@@ -51,7 +49,7 @@ const handleMouseLeave = () => {
   }, [charIndex, roleIndex]);
 
   return (
-    <section className="hero" id="about">
+    <section className="hero">
       <div
   className="hero-photo"
   onMouseEnter={handleMouseEnter}
@@ -74,22 +72,16 @@ const handleMouseLeave = () => {
 </div>
 
       <div className="hero-text">
-        <h1>yo, the name's venedict</h1>
+        <h1>yo, the name's Venedict</h1>
         <p>
-          Computer Science Student | LSPU - Siniloan Campus | Major in Intelligent Systems
+          cat Lover | matcha Lover | nagbabasa ng books | hates period cramps | kakampink, dds, solid bbm | politically aware | mage user sa ml 
         </p>
-
-        <div className="tech-icons">
-          <FaJava title="Java" />
-          <SiJavascript title="JavaScript" />
-          <FaPython title="Python" />
-          <TbBrandCSharp title="C#" />
-        </div>
 
         <p className="typing-line">
-        <strong>{text}</strong>
-          <span className="cursor">|</span>
-        </p>
+  <span className="aspiring-label">Aspiring</span>
+  <strong>{text}</strong>
+  <span className="cursor">|</span>
+</p>
 
         <div className="hero-buttons">
   <div className="email-btn-wrapper">
