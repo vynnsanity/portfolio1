@@ -74,7 +74,7 @@ const handleMouseLeave = () => {
       <div className="hero-text">
         <h1>yo, the name's Venedict</h1>
         <p>
-          cat lover | matcha lover | nagbabasa ng books | hates period cramps | kakampink, dds, solid bbm | politically aware | mage user sa ml 
+          Computer Science Student | Major in Intelligent Systems | LSPU - Siniloan Campus 
         </p>
 
         <p className="typing-line">
