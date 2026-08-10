@@ -11,7 +11,7 @@ function Hero() {
   const [charIndex, setCharIndex] = useState(0);
   const [copied, setCopied] = useState(false);
   const email = "vperezvenedict@gmail.com";
-  const [animState, setAnimState] = useState("idle"); // "idle" | "enter" | "leave"
+  const [animState, setAnimState] = useState("idle");
   const leaveTimer = useRef(null);
 
 const handleMouseEnter = () => {

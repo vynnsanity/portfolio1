@@ -1,3 +1,4 @@
+css
 * {
   margin: 0;
   padding: 0;
@@ -126,27 +127,121 @@ body {
 }
 
 @keyframes glitch-out {
-  0%   { clip-path: inset(0 0 0 0);       transform: translate(0, 0);      filter: none; opacity: 1; }
-  10%  { clip-path: inset(10% 0 60% 0);   transform: translate(-6px, 2px); filter: drop-shadow(-4px 0 red) drop-shadow(4px 0 blue); }
-  22%  { clip-path: inset(0 70% 0 5%);    transform: translate(5px, -5px); filter: drop-shadow(5px 0 red) drop-shadow(-5px 0 blue); }
-  35%  { clip-path: inset(50% 0 10% 0);   transform: translate(5px, -3px); filter: drop-shadow(-3px 0 red) drop-shadow(3px 0 blue); }
-  48%  { clip-path: inset(0 10% 0 75%);   transform: translate(-7px, 4px); filter: drop-shadow(6px 0 red) drop-shadow(-6px 0 blue); }
-  60%  { clip-path: inset(20% 0 45% 0);   transform: translate(-4px, 1px); filter: drop-shadow(-4px 0 red) drop-shadow(4px 0 blue); }
-  72%  { clip-path: inset(0 40% 0 45%);   transform: translate(6px, -4px); filter: drop-shadow(4px 0 red) drop-shadow(-4px 0 blue); }
-  85%  { clip-path: inset(30% 0 20% 0);   transform: translate(2px, -1px); filter: drop-shadow(-2px 0 red) drop-shadow(2px 0 blue); opacity: 1; }
-  100% { clip-path: inset(0 0 0 0);       transform: translate(0, 0);      filter: none; opacity: 0; }
+  0% {
+    clip-path: inset(0 0 0 0);
+    transform: translate(0, 0);
+    filter: none;
+    opacity: 1;
+  }
+
+  10% {
+    clip-path: inset(10% 0 60% 0);
+    transform: translate(-6px, 2px);
+    filter: drop-shadow(-4px 0 red) drop-shadow(4px 0 blue);
+  }
+
+  22% {
+    clip-path: inset(0 70% 0 5%);
+    transform: translate(5px, -5px);
+    filter: drop-shadow(5px 0 red) drop-shadow(-5px 0 blue);
+  }
+
+  35% {
+    clip-path: inset(50% 0 10% 0);
+    transform: translate(5px, -3px);
+    filter: drop-shadow(-3px 0 red) drop-shadow(3px 0 blue);
+  }
+
+  48% {
+    clip-path: inset(0 10% 0 75%);
+    transform: translate(-7px, 4px);
+    filter: drop-shadow(6px 0 red) drop-shadow(-6px 0 blue);
+  }
+
+  60% {
+    clip-path: inset(20% 0 45% 0);
+    transform: translate(-4px, 1px);
+    filter: drop-shadow(-4px 0 red) drop-shadow(4px 0 blue);
+  }
+
+  72% {
+    clip-path: inset(0 40% 0 45%);
+    transform: translate(6px, -4px);
+    filter: drop-shadow(4px 0 red) drop-shadow(-4px 0 blue);
+  }
+
+  85% {
+    clip-path: inset(30% 0 20% 0);
+    transform: translate(2px, -1px);
+    filter: drop-shadow(-2px 0 red) drop-shadow(2px 0 blue);
+    opacity: 1;
+  }
+
+  100% {
+    clip-path: inset(0 0 0 0);
+    transform: translate(0, 0);
+    filter: none;
+    opacity: 0;
+  }
 }
 
 @keyframes glitch-in {
-  0%   { clip-path: inset(0 0 0 0);       transform: translate(0, 0);      filter: none; opacity: 0; }
-  10%  { clip-path: inset(15% 0 55% 0);   transform: translate(6px, -2px); filter: drop-shadow(4px 0 red) drop-shadow(-4px 0 blue); opacity: 1; }
-  22%  { clip-path: inset(0 15% 0 70%);   transform: translate(-5px, 5px); filter: drop-shadow(-5px 0 red) drop-shadow(5px 0 blue); }
-  35%  { clip-path: inset(45% 0 15% 0);   transform: translate(-5px, 3px); filter: drop-shadow(3px 0 red) drop-shadow(-3px 0 blue); }
-  48%  { clip-path: inset(0 65% 0 8%);    transform: translate(7px, -4px); filter: drop-shadow(-6px 0 red) drop-shadow(6px 0 blue); }
-  60%  { clip-path: inset(25% 0 40% 0);   transform: translate(4px, -1px); filter: drop-shadow(4px 0 red) drop-shadow(-4px 0 blue); }
-  72%  { clip-path: inset(0 45% 0 40%);   transform: translate(-6px, 4px); filter: drop-shadow(-4px 0 red) drop-shadow(4px 0 blue); }
-  85%  { clip-path: inset(35% 0 18% 0);   transform: translate(-2px, 1px); filter: drop-shadow(2px 0 red) drop-shadow(-2px 0 blue); }
-  100% { clip-path: inset(0 0 0 0);       transform: translate(0, 0);      filter: none; opacity: 1; }
+  0% {
+    clip-path: inset(0 0 0 0);
+    transform: translate(0, 0);
+    filter: none;
+    opacity: 0;
+  }
+
+  10% {
+    clip-path: inset(15% 0 55% 0);
+    transform: translate(6px, -2px);
+    filter: drop-shadow(4px 0 red) drop-shadow(-4px 0 blue);
+    opacity: 1;
+  }
+
+  22% {
+    clip-path: inset(0 15% 0 70%);
+    transform: translate(-5px, 5px);
+    filter: drop-shadow(-5px 0 red) drop-shadow(5px 0 blue);
+  }
+
+  35% {
+    clip-path: inset(45% 0 15% 0);
+    transform: translate(-5px, 3px);
+    filter: drop-shadow(3px 0 red) drop-shadow(-3px 0 blue);
+  }
+
+  48% {
+    clip-path: inset(0 65% 0 8%);
+    transform: translate(7px, -4px);
+    filter: drop-shadow(-6px 0 red) drop-shadow(6px 0 blue);
+  }
+
+  60% {
+    clip-path: inset(25% 0 40% 0);
+    transform: translate(4px, -1px);
+    filter: drop-shadow(4px 0 red) drop-shadow(-4px 0 blue);
+  }
+
+  72% {
+    clip-path: inset(0 45% 0 40%);
+    transform: translate(-6px, 4px);
+    filter: drop-shadow(-4px 0 red) drop-shadow(4px 0 blue);
+  }
+
+  85% {
+    clip-path: inset(35% 0 18% 0);
+    transform: translate(-2px, 1px);
+    filter: drop-shadow(2px 0 red) drop-shadow(-2px 0 blue);
+  }
+
+  100% {
+    clip-path: inset(0 0 0 0);
+    transform: translate(0, 0);
+    filter: none;
+    opacity: 1;
+  }
 }
 
 .hero-photo:hover .photo-front {
@@ -164,7 +259,6 @@ body {
   object-fit: cover;
   background: #f2f2f2;
 }
-
 
 .hero-text {
   flex: 1;
@@ -184,7 +278,7 @@ body {
 }
 
 /* CCS Stud, LSPU, IS */
-.hero-text p { 
+.hero-text p {
   font-size: 16px;
   line-height: 1.6;
   color: #f2f2f2;
@@ -219,7 +313,9 @@ body {
 }
 
 @keyframes blink {
-  50% { opacity: 0; }
+  50% {
+    opacity: 0;
+  }
 }
 
 .hero-buttons {
@@ -273,6 +369,7 @@ body {
 .btn-dark:hover {
   background: #ff1a3c;
 }
+
 .email-btn-wrapper {
   position: relative;
   display: inline-flex;
@@ -298,6 +395,7 @@ body {
 .email-btn-wrapper:hover .email-tooltip {
   opacity: 1;
 }
+
 .section {
   padding: 80px 64px;
   max-width: 1000px;
@@ -406,6 +504,11 @@ body {
   line-height: 1.6;
   margin: 0 20px 20px;
 }
+
+/* =========================================================
+   LIGHTBOX
+   ========================================================= */
+
 .lightbox-overlay {
   position: fixed;
   inset: 0;
@@ -414,35 +517,43 @@ body {
   align-items: center;
   justify-content: center;
   z-index: 100;
-  padding: 40px;
+  padding: 20px;
 }
 
 .lightbox-content {
   position: relative;
-  max-width: 90vw;
-  max-height: 90vh;
+  width: 100%;
+  max-width: 1000px;
+  height: 90vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
+  justify-content: center;
 }
 
 .lightbox-image {
-  max-width: 100%;
-  max-height: 80vh;
+  display: block;
+  max-width: calc(100% - 120px);
+  max-height: calc(100% - 60px);
+  width: auto;
+  height: auto;
   object-fit: contain;
   border-radius: 8px;
   border: 1px solid #2a2a2a;
 }
 
 .lightbox-caption {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
   color: #f2f2f2;
-  margin-top: 16px;
   font-size: 16px;
+  white-space: nowrap;
 }
 
 .lightbox-close {
   position: absolute;
-  top: -40px;
+  top: 0;
   right: 0;
   background: none;
   border: none;
@@ -450,35 +561,47 @@ body {
   font-size: 24px;
   cursor: pointer;
   padding: 8px;
+  z-index: 10;
 }
 
 .lightbox-close:hover {
   color: #e6001e;
-  color: #e6001e;
 }
+
 .lightbox-arrow {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
+  z-index: 10;
+
   background: rgba(20, 20, 20, 0.8);
   border: 1px solid #2a2a2a;
   color: #f2f2f2;
+
   font-size: 32px;
   width: 48px;
   height: 48px;
+
   border-radius: 50%;
   cursor: pointer;
+
   display: flex;
   align-items: center;
   justify-content: center;
   line-height: 1;
 }
+
+.lightbox-arrow:hover {
+  background: rgba(230, 0, 30, 0.8);
+  border-color: #e6001e;
+}
+
 .lightbox-arrow-left {
-  left: -60px;
+  left: 10px;
 }
 
 .lightbox-arrow-right {
-  right: -60px;
+  right: 10px;
 }
 
 /* Certifications */
@@ -534,6 +657,7 @@ body {
   font-size: 12px;
   margin: 0 20px 20px;
 }
+
 /* Certs */
 
 /* ===== Mobile responsiveness ===== */
@@ -602,11 +726,19 @@ body {
     font-size: 16px;
   }
 
-  /* Lightbox: arrows were positioned outside the image (left: -60px /
-     right: -60px), which overflows off-screen on narrow viewports.
-     Move them inside the image edges instead. */
+  /* Lightbox - Mobile */
   .lightbox-overlay {
     padding: 16px;
+  }
+
+  .lightbox-content {
+    width: 100%;
+    height: 90vh;
+  }
+
+  .lightbox-image {
+    max-width: calc(100% - 80px);
+    max-height: calc(100% - 60px);
   }
 
   .lightbox-arrow {
@@ -616,11 +748,20 @@ body {
   }
 
   .lightbox-arrow-left {
-    left: 8px;
+    left: 4px;
   }
 
   .lightbox-arrow-right {
-    right: 8px;
+    right: 4px;
+  }
+
+  .lightbox-caption {
+    font-size: 14px;
+  }
+
+  .lightbox-close {
+    top: 0;
+    right: 0;
   }
 }
 
@@ -638,5 +779,15 @@ body {
   .projects-grid,
   .certs-grid {
     grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+
+  .lightbox-image {
+    max-width: calc(100% - 70px);
+  }
+
+  .lightbox-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 22px;
   }
 }

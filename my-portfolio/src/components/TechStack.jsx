@@ -33,7 +33,7 @@ function TechStack() {
       <h2 className="section-title">Tech Stack</h2>
 
       <div className="stack-group">
-        <h3 className="stack-subtitle">Languages</h3>
+        <h3 className="stack-subtitle">Programming Languages</h3>
         <div className="stack-grid">
           {languages.map((item) => (
             <div className="stack-item" key={item.name}>
