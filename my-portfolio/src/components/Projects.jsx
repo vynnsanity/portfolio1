@@ -25,10 +25,9 @@ import Deadlock2Img from "../assets/projects/Deadlock2.png";
 import DeadlockI3mg from "../assets/projects/Deadlock3.png";
 const projects = [
   {
-    title: "Cyber Watchdog",
-    description:
-      "Our Ongoing Undergraduate Thesis Project - A system that scans and detects Evil Twin Attacks on Free Public Wi-Fi using Machine Learning- Alerts users whether they are connected to a legitimate public network or a fake hotspot set up by a hacker ",
-    images: [CyberWatchdogImg, CyberWatchdog1Img],
+    title: "L-SCARY U",
+    description: "Our final project in Application Development and Object-Oriented Programming - A 2D horror-educational game where aliens invaded LSPU Siniloan Campus - the player must navigate through the campus and face various challenges to survive and escape.",
+    images: [LSCARYImg, LSCARY1Img, LSCARY2Img, LSCARY3Img, LSCARY4Img, LSCARY5Img, LSCARY6Img, LSCARY7Img, LSCARY8Img, LSCARY9Img, LSCARY10Img, LSCARY11Img ],
   },
   {
     title: "GuitarAI",
@@ -37,14 +36,15 @@ const projects = [
     images: [GuitarImg, GuitarI1mg, GuitarI2mg, GuitarI3mg, GuitarI4mg, GuitarI5mg],
   },
   {
-    title: "L-SCARY U",
-    description: "Our final project in Application Development and Object-Oriented Programming - A 2D horror-educational game where aliens invaded LSPU Siniloan Campus - the player must navigate through the campus and face various challenges to survive and escape.",
-    images: [LSCARYImg, LSCARY1Img, LSCARY2Img, LSCARY3Img, LSCARY4Img, LSCARY5Img, LSCARY6Img, LSCARY7Img, LSCARY8Img, LSCARY9Img, LSCARY10Img, LSCARY11Img ],
-  },
-  {
     title: "Deadlock Banker's Algorithm Simulator",
     description: "Our final project in Operating Systems - A simulator that demonstrates the Banker's Algorithm for deadlock avoidance in operating systems, allowing users to visualize and understand how the algorithm works in managing resource allocation and preventing deadlocks.",
     images: [DeadlockImg, Deadlock1Img, Deadlock2Img, DeadlockI3mg],
+  },
+  {
+    title: "Cyber Watchdog",
+    description:
+      "Our Ongoing Undergraduate Thesis Project - A system that scans and detects Evil Twin Attacks on Free Public Wi-Fi using Machine Learning- Alerts users whether they are connected to a legitimate public network or a fake hotspot set up by a hacker ",
+    images: [CyberWatchdogImg, CyberWatchdog1Img],
   },
 ];
 function Projects() {
